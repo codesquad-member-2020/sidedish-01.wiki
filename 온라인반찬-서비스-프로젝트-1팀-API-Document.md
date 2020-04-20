@@ -56,4 +56,4 @@
 * [API Request & Reponse](https://github.com/codesquad-member-2020/sidedish-01/wiki/API-Request-&-Reponse)
 
 ## Data Information
-* [Data Information](https://github.com/codesquad-member-2020/todo-4/wiki/Data-Information)
+* [Data Information](https://github.com/codesquad-member-2020/sidedish-01/wiki/Data-Infomation)
