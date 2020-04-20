@@ -53,7 +53,7 @@
 
 ## Request & Response
 * [Mock API URL 정보](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
-* [API Request & Reponse](https://github.com/codesquad-member-2020/todo-4/wiki/API-Request-&-Response)
+* [API Request & Reponse](https://github.com/codesquad-member-2020/sidedish-01/wiki/API-Request-&-Reponse)
 
 ## Data Information
 * [Data Information](https://github.com/codesquad-member-2020/todo-4/wiki/Data-Information)
