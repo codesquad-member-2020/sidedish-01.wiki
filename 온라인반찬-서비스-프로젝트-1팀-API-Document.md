@@ -52,6 +52,7 @@
 ※ 음식 사진을 제공하지 않는 반찬이 있다
 
 ## Request & Response
+[Mock API URL 정보](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
 [API Request & Reponse](https://github.com/codesquad-member-2020/todo-4/wiki/API-Request-&-Response)
 
 ## Data Information
