@@ -54,6 +54,7 @@
 ## Request & Response
 * [Mock API URL 정보](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
 * [API Request & Reponse](https://github.com/codesquad-member-2020/sidedish-01/wiki/API-Request-&-Reponse)
+* [반찬서비스 Mock API 데이터형태](https://docs.google.com/spreadsheets/d/17oBM74XKAAJdk0NhxQp54gz19tC-P-DY_K3KOiR5GjE/edit#gid=0)
 
 ## Data Information
 * [Data Information](https://github.com/codesquad-member-2020/sidedish-01/wiki/Data-Infomation)
