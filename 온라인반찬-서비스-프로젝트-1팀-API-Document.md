@@ -11,7 +11,7 @@
 | /api/side                  | GET | 밑반찬 전체 반환                 | 200  |
 | /api/side/{detail_hash}    | GET | 밑반찬 개별 반환                 | 200  |
 | /api/detail/{hash}         | GET | hash 값에 따라 개별 반찬 상세페이지 반환 | 200  |
-| /api/authocomplete/{query} | GET | query 값에 따라 검색 자동완성 반환    | 200  |
+| /api/autocomplete/{query} | GET | query 값에 따라 검색 자동완성 반환    | 200  |
 
 ## Detail_Hash list
 | 베스트 반찬   |                              |
