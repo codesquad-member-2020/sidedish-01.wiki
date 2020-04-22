@@ -20,16 +20,17 @@
 "api"       List<String>
 ```
 
-## GET /api/main (/api/soup, /api/side)
+## GET /api/categories/{category_id}
 
 ### RESPONSE
 ```JSON
 {
     "status" : "Success",
-    "category" : "든든한 반찬",
+    "category_id" : 1,
+    "category_name" : "든든한 반찬",
     "category_description" : "푸짐하게 먹을 수 있는 든든한 반찬 ",
-    "banchan" : {
-        "id": "HBDEF",
+    "banchans" : [{
+        "banchan_id": 1,
         "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
         "alt": "[미노리키친] 규동 250g",
         "delivery_type": [
@@ -43,7 +44,24 @@
         "badge": [
             "이벤트특가"
         ]
-    }
+    },
+    {
+        "banchan_id": 2,
+        "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
+        "alt": "[미노리키친] 규동2 250g",
+        "delivery_type": [
+            "새벽배송",
+            "전국택배"
+        ],
+        "title": "[미노리키친] 규동2 250g",
+        "description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥2",
+        "normal_price": "6,500",
+        "sale_price": "7,000원",
+        "badge": [
+            "이벤트특가"
+        ]
+       }
+    ]
 }
 			
 ```
@@ -71,14 +89,15 @@
 ```
 
 
-## GET /api/detail/{detail_hash} (카드 수정)
+## GET /api/categories/{category_id}/banchans/{banchan_id} (반찬 상세 페이지)
+ex) api/categories/1/banchans/1
 
 ### RESPONSE
 ```java
 {
   "status" : "Success",
-  "item_number": "HBDEF",
-  "top_images": {
+  "banchan_id": 1,
+  "data": {
     "main_image": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
     "thumb_images": [
       "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
