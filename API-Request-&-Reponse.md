@@ -1,4 +1,4 @@
-## GET /api/collection (전체 URL 반환)
+## GET / (전체 URL 반환)
 
 ### RESPONSE
 - 성공 응답코드 200
