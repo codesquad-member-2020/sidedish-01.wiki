@@ -1,18 +1,17 @@
 # Side-Dish-1 API
 ## Mockup API URL
-| URL                        | 메소드 | 설명                        | 응답코드 |
-|----------------------------|-----|---------------------------|------|
-| /api/collection            | GET | 전체 URL 반환              | 200  |
-| /api/best                  | GET | 베스트 반찬 전체 반환              | 200  |
-| /api/best/{category_id}    | GET | 베스트 반찬 개별 반환              | 200  |
-| /api/main                  | GET | 든든한 반찬 전체 반환              | 200  |
-| /api/main/{detail_hash}    | GET | 든든한 반찬 개별 반환              | 200  |
-| /api/soup                  | GET | 국물 요리 전체 반환               | 200  |
-| /api/soup/{detail_hash}    | GET | 국물 요리 개별 반환               | 200  |
-| /api/side                  | GET | 밑반찬 전체 반환                 | 200  |
-| /api/side/{detail_hash}    | GET | 밑반찬 개별 반환                 | 200  |
-| /api/detail/{hash}         | GET | hash 값에 따라 개별 반찬 상세페이지 반환 | 200  |
-| /api/autocomplete/{query} | GET | query 값에 따라 검색 자동완성 반환    | 200  |
+
+| URL                                             | 메소드 | 설명               | 응답코드 |
+|-------------------------------------------------|-----|------------------|------|
+| /                                               | GET | 전체 API 리스트 반환    | 200  |
+| /categories/{category_id}                       | GET | 특정 카테고리 반찬 목록 반환 | 200  |
+| /categories/{category_id}/banchans/{banchan_id} | GET | 반찬 상세페이지 반환      | 200    |
+
+#### category_id 정보
+* 1 : main(든든한 반찬)
+* 2 : soup (국물요리)
+* 3 : side (밑반찬)
+
 
 ## Detail_Hash list
 | 베스트 반찬   |                              |
