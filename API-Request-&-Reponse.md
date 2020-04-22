@@ -39,8 +39,8 @@
 			],
 			"title": "[미노리키친] 규동 250g",
 			"description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
-			"normal_price": "6,500",
-			"sale_price": "7,000원",
+			"normal_price": 6500,
+			"sale_price": 7000,
 			"badge": [
 				"이벤트특가"
 			]
@@ -55,8 +55,8 @@
 			],
 			"title": "[미노리키친] 규동2 250g",
 			"description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥2",
-			"normal_price": "6,500",
-			"sale_price": "7,000원",
+			"normal_price": 6500,
+			"sale_price": 7000,
 			"badge": [
 				"이벤트특가"
 			]
@@ -80,8 +80,8 @@
     "delivery_type":         List<String>
     "title":                 String
     "description":           String
-    "normal_price":          String
-    "sale_price":            String Nullable
+    "normal_price":          Integer
+    "sale_price":            Integer Nullable
     "badge":                 List<String>
 ]
 
@@ -108,8 +108,8 @@ ex) api/categories/1/banchans/1
 		"point": "52원",
 		"delivery_info": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
 		"delivery_fee": "2,500원 (40,000원 이상 구매 시 무료)",
-		"sale_price": "6,500원",
-		"normal_price": "7,000원",
+		"sale_price": 6500,
+		"normal_price": 7000,
 		"detail_images": [
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg",
@@ -138,7 +138,11 @@ ex) api/categories/1/banchans/1
 "point"           String
 "delivery_info"   String
 "delivery_fee"    String
-"sale_price"      String Nullable
-"normal_price"    String
+"sale_price"      Integer Nullable
+"normal_price"    Integer
 "detail_images"   List<String>
 ```
+
+#### 참고 사항
+- sale 하지 않는 상품이어도 sale_price 항목은 존재하고 null 값으로 리턴
+- badge가 없는 상품도 json 항목에 포함시키고 빈 array를 리턴
