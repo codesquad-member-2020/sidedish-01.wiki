@@ -11,6 +11,7 @@ API REQUEST 보내실 곳
      ~   http://15.164.230.70/api/banchans/24  : 반찬은 24번까지 있습니다.
 
 참고사항
+--
 
 - thumbs 이미지와 details 를 수정하였습니다.
 - badges 와 delivery_types 가 null 이면 에러가 생겨서 모든 반찬이 뱃지와 배송 타입을 가지고 있습니다.
