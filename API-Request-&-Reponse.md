@@ -19,7 +19,7 @@ API REQUEST 보내실 곳
 - 뱃지의 종류는 2가지이고 띄어쓰기 없이 스트링입니다.
     - "이벤트특가", "론칭특가", 
 - api 요청하는데 필요한 url들을 리턴하는 api 를 추가하였습니다.
-
+- banchanDetail 의 normal_price 와 sale_price 를 int 로 수정하였습니다.
 
 ## GET / (전체 URL 반환)
 
