@@ -1,3 +1,9 @@
+0424 수정 사항 
+- 모든 json 데이터의 공통적으로 들어가는 status 의 SUCCESS , FAIL 은 대문자로 표기
+- 모든 값들을 "data"로 묶어서 보냄
+
+
+
 ## GET / (전체 URL 반환)
 
 ### RESPONSE
