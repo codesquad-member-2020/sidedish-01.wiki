@@ -67,7 +67,7 @@
 				"description":"일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥2",
 				"normal_price":6500,
 				"sale_price":7000,
-				"badge":[
+				"badges":[
 					"이벤트특가"
 				]
 			}
@@ -93,7 +93,7 @@
     "description":           String
     "normal_price":          Integer
     "sale_price":            Integer Nullable
-    "badge":                 List<String>
+    "badges":                 List<String>
 ]
 
 ```
