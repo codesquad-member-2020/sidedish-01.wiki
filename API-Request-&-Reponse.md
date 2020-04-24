@@ -134,8 +134,7 @@ API REQUEST 보내실 곳
 [
     "id":                    String
     "image":                 String
-    "alt":                   String
-    "delivery_type":         List<String>
+    "delivery_types":         List<String>
     "title":                 String
     "description":           String
     "normal_price":          Integer
@@ -154,21 +153,21 @@ ex) api/categories/1/banchans/1
 {
 	"status":"SUCCESS",
 	"data":{
-		"banchan_id":1,
+		"banchanDetail_Id":1,
 		"main_image":"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
-		"thumb_images":[
+		"thumbs":[
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/6ef14155afc5b47e8c9efd762f7a6096.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/8744504ff3bc315f901dca1f26fe63a1.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/e30bd6de9340fc05db3cd1d1329b2c56.jpg"
 		],
 		"description":"일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
-		"point":"52원",
+		"point":"52",
 		"delivery_info":"서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
 		"delivery_fee":"2,500원 (40,000원 이상 구매 시 무료)",
 		"sale_price":6500,
 		"normal_price":7000,
-		"detail_images":[
+		"details":[
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg",
 			"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/72f1049b047f65f42a267d5bbd1e6204.jpg",
@@ -191,16 +190,12 @@ ex) api/categories/1/banchans/1
 "detail_hash"     String
 "status"          String
 "top_image"       String
-"thumb_images"    List<String>
+"thumbs"          List<String>
 "description"     String
 "point"           String
 "delivery_info"   String
 "delivery_fee"    String
 "sale_price"      Integer Nullable
 "normal_price"    Integer
-"detail_images"   List<String>
+"details"         List<String>
 ```
-
-#### 참고 사항
-- sale 하지 않는 상품이어도 sale_price 항목은 존재하고 null 값으로 리턴
-- badge가 없는 상품도 json 항목에 포함시키고 빈 array를 리턴
