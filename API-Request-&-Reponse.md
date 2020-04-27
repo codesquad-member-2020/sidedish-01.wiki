@@ -1,14 +1,14 @@
 
-API REQUEST 보내실 곳 
+API REQUEST 보내실 곳 (0428 2am api 요청 url 변경되었습니다)
 ----
 
-0. http://15.164.230.70/api/urls               : 3가지 카테고리를 반환하는 url 주소를 가진 List<String> 반환
-1. http://15.164.230.70/api/categories/1       : main 카테고리 반환     
-2. http://15.164.230.70/api/categories/2       : soup 카테고리 반환
-3. http://15.164.230.70/api/categories/3       : side 카테고리 반환
-4. http://15.164.230.70/api/banchans/1         : 1번 반찬 상세정보 반환
+0. http://15.164.229.13/api/urls               : 3가지 카테고리를 반환하는 url 주소를 가진 List<String> 반환
+1. http://15.164.229.13/api/categories/1       : main 카테고리 반환     
+2. http://15.164.229.13/api/categories/2       : soup 카테고리 반환
+3. http://15.164.229.13/api/categories/3       : side 카테고리 반환
+4. http://15.164.229.13/api/banchans/1         : 1번 반찬 상세정보 반환
 
-     ~   http://15.164.230.70/api/banchans/24  : 반찬은 24번까지 있습니다.
+     ~   http://15.164.229.13/api/banchans/24  : 반찬은 24번까지 있습니다.
 
 참고사항
 --
